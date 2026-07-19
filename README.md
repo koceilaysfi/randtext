@@ -129,7 +129,7 @@ make clean
 | `--help` | Afficher l'aide détaillée |
 
 ### Exemple
-
+  
 ```bash
 # Générer 200 mots à partir de moby_dick.txt avec un contexte d'ordre 2
 ./randtext --order=2 --limit=200 --seed=42 moby_dick.txt
